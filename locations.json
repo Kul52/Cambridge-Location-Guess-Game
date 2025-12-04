@@ -1,0 +1,154 @@
+{
+  "days": {
+    "1": [
+      {
+        "name": "Botanical Gardens",
+        "lat": 52.1978,
+        "lng": 0.1267,
+        "image": "images/Day 1/Botanical Gardens.jpeg",
+        "description": "Cambridge University Botanic Garden"
+      },
+      {
+        "name": "Espresso Lane Cafe",
+        "lat": 52.2053,
+        "lng": 0.1218,
+        "image": "images/Day 1/Espresso Lane Cafe.jpeg",
+        "description": "Popular cafe in Cambridge"
+      },
+      {
+        "name": "Squire Law Library",
+        "lat": 52.2025,
+        "lng": 0.1195,
+        "image": "images/Day 1/Squire Law Library.jpeg",
+        "description": "University of Cambridge law library"
+      },
+      {
+        "name": "Trinity Bar",
+        "lat": 52.2069,
+        "lng": 0.1165,
+        "image": "images/Day 1/Trinity Bar.jpeg",
+        "description": "Bar near Trinity College"
+      }
+    ],
+    "2": [
+      {
+        "name": "Fitz Museum",
+        "lat": 52.1993,
+        "lng": 0.1195,
+        "image": "images/Day 2/Fitz Museum.jpeg",
+        "description": "Fitzwilliam Museum - Art and antiquities"
+      },
+      {
+        "name": "Institute for Manufacturing",
+        "lat": 52.2110,
+        "lng": 0.0920,
+        "image": "images/Day 2/Institute for Manufacturing.jpeg",
+        "description": "Cambridge University's IfM"
+      },
+      {
+        "name": "Selwyn College Hall",
+        "lat": 52.2001,
+        "lng": 0.1138,
+        "image": "images/Day 2/Selwyn College Hall.jpg",
+        "description": "Dining hall at Selwyn College"
+      },
+      {
+        "name": "University Sports Centre",
+        "lat": 52.2035,
+        "lng": 0.1008,
+        "image": "images/Day 2/University Sports Centre.jpeg",
+        "description": "Cambridge University sports facilities"
+      }
+    ],
+    "3": [
+      {
+        "name": "British Antarctic Survey",
+        "lat": 52.1880,
+        "lng": 0.1340,
+        "image": "images/Day 3/British Antarctic Survey.jpeg",
+        "description": "Polar research institute"
+      },
+      {
+        "name": "Jesus Lane",
+        "lat": 52.2085,
+        "lng": 0.1225,
+        "image": "images/Day 3/Jesus Lane.jpeg",
+        "description": "Historic street near Jesus College"
+      },
+      {
+        "name": "Pembroke (Dolby Court)",
+        "lat": 52.2018,
+        "lng": 0.1177,
+        "image": "images/Day 3/Pembroke (Dolby Court).jpeg",
+        "description": "Modern court at Pembroke College"
+      },
+      {
+        "name": "Scudamore's",
+        "lat": 52.2048,
+        "lng": 0.1154,
+        "image": "images/Day 3/Scudamore's.jpeg",
+        "description": "Famous Cambridge punting company"
+      }
+    ],
+    "4": [
+      {
+        "name": "Cambridge Fire Station",
+        "lat": 52.2028,
+        "lng": 0.1345,
+        "image": "images/Day 4/Cambridge Fire Station.jpeg",
+        "description": "Local fire station"
+      },
+      {
+        "name": "Chemistry Department",
+        "lat": 52.1974,
+        "lng": 0.1246,
+        "image": "images/Day 4/Chemistry Department.jpeg",
+        "description": "University chemistry research facility"
+      },
+      {
+        "name": "Kiki's",
+        "lat": 52.2055,
+        "lng": 0.1210,
+        "image": "images/Day 4/Kiki's.jpeg",
+        "description": "Restaurant or cafe in Cambridge"
+      },
+      {
+        "name": "Reiss",
+        "lat": 52.2058,
+        "lng": 0.1185,
+        "image": "images/Day 4/Reiss.jpeg",
+        "description": "Retail store in Cambridge city center"
+      }
+    ],
+    "5": [
+      {
+        "name": "Cavendish Laboratory",
+        "lat": 52.2115,
+        "lng": 0.0976,
+        "image": "images/Day 5/Cavendish Laboratory.jpeg",
+        "description": "Historic physics research laboratory"
+      },
+      {
+        "name": "Great St Mary's",
+        "lat": 52.2057,
+        "lng": 0.1180,
+        "image": "images/Day 5/Great St Mary's.jpeg",
+        "description": "University church with tower views"
+      },
+      {
+        "name": "Queens College",
+        "lat": 52.2020,
+        "lng": 0.1147,
+        "image": "images/Day 5/Queens College.jpeg",
+        "description": "Historic Cambridge college"
+      },
+      {
+        "name": "St John's",
+        "lat": 52.2083,
+        "lng": 0.1167,
+        "image": "images/Day 5/St John's.jpeg",
+        "description": "St John's College"
+      }
+    ]
+  }
+}
